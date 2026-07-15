@@ -1,0 +1,32 @@
+import 'package:flutter/material.dart';
+
+// TO - DO
+const blackColor = Color.fromARGB(255, 54, 55, 55);
+const whiteColor = Color(0xffFFFFFF);
+const greyDividerColor = Color(0xffEAECF0);
+const orangeColor = Color(0xffE25100);
+const darkGreyColor = Color(0xff6B7586);
+const liteWhiteColor = Color(0xffF6F4F5);
+const categoryBgColor = Color(0xffF5F7FB);
+const thinDividerColor = Color(0xffEAECF0);
+const redColor = Color(0xffE22900);
+const mediumGreyColor = Color(0xffC4CAD0);
+const liteGreyColor = Color(0xffFBFCFF);
+const greydividerColor = Color(0xffEAECF0);
+const greyReadTextColor = Color(0xff98A0AE);
+const readOnlyFieldColor = Color.fromARGB(255, 210, 213, 216);
+const greenTextColor = Color(0xff278C4C);
+const greyTextColorDark = Color(0xff475C7C);
+const greyBackgroundDarkColor = Color(0xffF5F7FB);
+const blueColor = Color(0xFF1473E6);
+const darkblueColor = Colors.blueAccent;
+const mainColor = Color(0xff346E96);
+const textformfiledColor = Color(0xffA7E0FF);
+const bgColor = Color(0xffDADADA);
+const homepagecolor = Color.fromARGB(255, 243, 243, 243);
+const appBarcolor = Color(0XffE7ECEF);
+// const xmpCancelButton = Color(0xFFE0E0E0);
+const xmpCancelButtonBorder = Color(0xFF707070);
+const xmpButtonColor = Color(0xFF0288D1);
+const runingStatusColor = Color(0xFFF3b600);
+const xmpaldicaButtonColor = Color(0xFF0288D1);
